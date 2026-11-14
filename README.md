@@ -1,5 +1,12 @@
-# 💫 About Me:
-🔭 I’m currently working on my projects TripTJ and Smart-Scholl-Manager <br><br>👯 I’m looking to collaborate on C# backend tools, embedded systems, and Linux automation<br><br>🤝 I’m looking for help with How to develop my own OS, a full-fledged AI and CyberSecurity<br><br>🌱 I’m currently learning Mobile and desktop development, driver development<br><br>💬 Ask me about Fedora Workstation, flashing custom ROMs/Recovery and Python programming language.<br>
+## 🚀 About Me
+
+**Software Engineer & Systems Developer**
+Focused on building scalable applications, deep-tech infrastructure, and automating complex workflows. 
+
+🔭 **Current Focus:** Spearheading the architecture and full-cycle development of **TripTJ** and **Smart-School-Manager** — creating efficient solutions for modern user needs.<br><br>
+👯 **Strategic Collaboration:** Actively seeking partnerships to build robust C# backend architectures, optimize embedded systems, and develop advanced Linux automation tools.<br><br>
+🌱 **Research & Development:** Currently expanding technical expertise in low-level engineering (OS and driver development), applied Artificial Intelligence, and Cybersecurity protocols, alongside cross-platform Mobile & Desktop engineering.<br><br>
+💬 **Technical Consultation:** Available to discuss Linux ecosystem optimization (Fedora Workstation), custom firmware implementation (Android ROMs/Recovery), and Python-based solutions.
 
 
 ## 🌐 Socials:
